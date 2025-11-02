@@ -1,0 +1,11 @@
+﻿@model PostDto
+@{
+    ViewData["Title"] = "Delete Post";
+}
+<h2>Delete Post</h2>
+<p>عنوان: <strong>@Model.Title</strong></p>
+<form method="post">
+    @Html.AntiForgeryToken()
+    <button class="btn btn-danger" type="submit">Delete</button>
+    <a class="btn btn-secondary" href="/admin/posts">Cancel</a>
+</form>

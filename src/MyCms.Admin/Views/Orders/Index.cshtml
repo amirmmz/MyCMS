@@ -1,0 +1,48 @@
+﻿@model IEnumerable<OrderListItemDto>
+@{
+    ViewData["Title"] = "Orders";
+}
+<div class="d-flex align-items-center mb-3">
+    <h1 class="h4 me-auto">Orders</h1>
+    <form method="get" class="d-flex gap-2">
+        <input name="q" value="@ViewBag.q" class="form-control" placeholder="شماره سفارش..." />
+        <select name="status" class="form-select">
+            <option value="">همه وضعیت‌ها</option>
+            @{
+                string cur = ViewBag.status as string ?? "";
+                string[] st = new[] { "PendingPayment", "Paid", "Canceled", "Draft" };
+                foreach (var s in st)
+                {
+                    <option value="@s" selected="@(cur==s ? "selected" : null)">@s</option>
+                }
+            }
+        </select>
+        <button class="btn btn-secondary">جستجو</button>
+    </form>
+</div>
+
+<table class="table align-middle">
+    <thead>
+        <tr>
+            <th>Number</th>
+            <th>Created</th>
+            <th>Status</th>
+            <th>Total</th>
+            <th>Items</th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var o in Model)
+        {
+            <tr>
+                <td>@o.Number</td>
+                <td>@o.CreatedAt.LocalDateTime</td>
+                <td>@o.Status</td>
+                <td>@o.Total.ToString("N0")</td>
+                <td>@o.ItemsCount</td>
+                <td><a class="btn btn-sm btn-primary" href="/admin/orders/@o.Id">Details</a></td>
+            </tr>
+        }
+    </tbody>
+</table>

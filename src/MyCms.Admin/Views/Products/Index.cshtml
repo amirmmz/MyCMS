@@ -1,0 +1,50 @@
+﻿@model IEnumerable<ProductListItemDto>
+
+@{
+    ViewData["Title"] = "Products";
+}
+<h2>Products</h2>
+@{
+    var cats = (List<MyCms.Application.Categories.CategoryListItemDto>)ViewBag.categories;
+    string cur = ViewBag.category as string ?? "";
+}
+<div class="d-flex gap-2 mb-3">
+    <a class="btn btn-sm @(string.IsNullOrEmpty(cur) ? "btn-primary" : "btn-outline-primary")" href="/products">همه</a>
+    @foreach (var c in cats)
+    {
+        <a class="btn btn-sm @(cur==c.Slug ? "btn-primary" : "btn-outline-primary")" href="/products?category=@c.Slug">@c.Name</a>
+    }
+</div>
+<!-- کارت‌های محصول مثل قبل -->
+
+<form class="mb-3">
+    <input name="q" class="form-control d-inline w-auto" value="@ViewBag.q" placeholder="جستجو..." />
+    <button class="btn btn-secondary">Search</button>
+    <a class="btn btn-primary" href="/admin/products/create">+ New</a>
+</form>
+<table class="table table-striped">
+    <thead><tr><th>Photo</th><th>SKU</th><th>Name</th><th>Slug</th><th>Price</th><th>Stock</th><th>Active</th><th></th></tr></thead>
+    <tbody>
+        @foreach (var p in Model)
+        {
+            <tr>
+                <td style="width:80px">
+                    @if (!string.IsNullOrWhiteSpace(p.ImageUrl))
+                    {
+                        <img src="@p.ImageUrl" alt="" style="width:64px;height:64px;object-fit:cover;border-radius:8px" />
+                    }
+                </td>
+                <td>@p.Sku</td>
+                <td>@p.Name</td>
+                <td>@p.Slug</td>
+                <td>@p.Price.ToString("N0")</td>
+                <td>@p.Stock</td>
+                <td>@(p.Active ? "Yes" : "No")</td>
+                <td>
+                    <a class="btn btn-sm btn-outline-primary" href="/admin/products/edit/@p.Id">Edit</a>
+                    <a class="btn btn-sm btn-outline-danger" href="/admin/products/delete/@p.Id">Delete</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

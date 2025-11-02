@@ -1,0 +1,6 @@
+@MyCms.Api_HostAddress = http://localhost:5104
+
+GET {{MyCms.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,10 @@
+﻿@model CategoryListItemDto
+<partial name="_ValidationScriptsPartial" /> <!-- اگر bundle داری -->
+<div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+<form method="post">
+    @Html.AntiForgeryToken()
+    <p>حذف «@Model.Name»؟</p>
+    <button class="btn btn-danger">تایید حذف</button>
+    <a class="btn btn-secondary" href="/admin/categories">انصراف</a>
+</form>

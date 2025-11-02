@@ -1,0 +1,20 @@
+﻿@{
+    ViewData["Title"] = "Home";
+    var posts = (IEnumerable<MyCms.Domain.Entities.Post>)ViewBag.LatestPosts;
+    var prods = (IEnumerable<MyCms.Domain.Entities.Product>)ViewBag.LatestProducts;
+}
+<h2>Latest Posts</h2>
+<ul>
+    @foreach (var p in posts)
+    {
+        <li><a href="/posts/@p.Slug">@p.Title</a></li>
+    }
+</ul>
+
+<h2 class="mt-4">Latest Products</h2>
+<ul>
+    @foreach (var p in prods)
+    {
+        <li><a href="/products/@p.Slug">@p.Name</a> — @p.Price.ToString("N0")</li>
+    }
+</ul>

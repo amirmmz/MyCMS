@@ -1,0 +1,52 @@
+﻿@model ProductUpsertDto
+
+@{
+    ViewData["Title"] = "Edit Product";
+}
+<h2>Create Product</h2>
+<partial name="_ValidationScriptsPartial" /> <!-- اگر bundle داری -->
+<div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+<form asp-action="Create" method="post" enctype="multipart/form-data">
+    @Html.AntiForgeryToken()
+    <div class="mb-3"><label>SKU</label><input asp-for="Sku" class="form-control" /></div>
+    <div class="mb-3"><label>Name</label><input asp-for="Name" class="form-control" /></div>
+    <div class="mb-3"><label>Slug</label><input asp-for="Slug" class="form-control" /></div>
+    <div class="mb-3"><label>Price</label><input asp-for="Price" class="form-control" /></div>
+    <div class="mb-3"><label>Stock</label><input asp-for="Stock" class="form-control" /></div>
+    @{
+        var cats = (List<CategoryListItemDto>)ViewBag.Categories;
+    }
+    <div class="mb-3">
+        <label class="form-label">دسته‌ها</label>
+        <select multiple class="form-select" asp-for="CategoryIds">
+            @foreach (var c in cats)
+            {
+                <option value="@c.Id" selected="@(Model.CategoryIds.Contains(c.Id) ? "selected" : null)">@c.Name</option>
+            }
+        </select>
+        <div class="form-text">برای انتخاب چندتایی Ctrl/⌘ را نگه دارید.</div>
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">آپلود تصویر</label>
+        <input type="file" name="imageFile" class="form-control" accept=".jpg,.jpeg,.png,.webp,.gif" />
+        <div class="form-text">فرمت‌های مجاز: jpg, png, webp, gif</div>
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">ALT</label>
+        <input asp-for="ImageAlt" class="form-control" />
+    </div>
+
+    @if (!string.IsNullOrWhiteSpace(Model?.ImageUrl))
+    {
+        <div class="mb-3">
+            <img src="@Model.ImageUrl" alt="@Model.ImageAlt" style="max-width:200px;border-radius:8px" />
+        </div>
+    }
+
+    <div class="form-check mb-3"><input asp-for="Active" class="form-check-input" /><label class="form-check-label" asp-for="Active">Active</label></div>
+    <button class="btn btn-primary" type="submit">ذخیره</button>
+    <a class="btn btn-secondary" href="/admin/products">Back</a>
+</form>

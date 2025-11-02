@@ -1,0 +1,11 @@
+﻿@model MyCms.Domain.Entities.Order
+@{
+    ViewData["Title"] = "Fake Payment";
+}
+<h2>Fake Payment</h2>
+<p>Order: <strong>@Model.Number</strong> — Total: <strong>@Model.Total.ToString("N0")</strong></p>
+<form method="post" action="/payment/fake/confirm">
+    @Html.AntiForgeryToken()
+    <input type="hidden" name="orderId" value="@Model.Id" />
+    <button class="btn btn-warning" type="submit">تأیید پرداخت</button>
+</form>

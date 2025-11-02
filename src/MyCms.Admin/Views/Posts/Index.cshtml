@@ -1,0 +1,28 @@
+﻿@model IEnumerable<PostListItemDto>
+@{
+    ViewData["Title"] = "Posts";
+}
+<h2>Posts</h2>
+<form class="mb-3">
+    <input name="q" class="form-control d-inline w-auto" value="@ViewBag.q" placeholder="جستجو..." />
+    <button class="btn btn-secondary">Search</button>
+    <a class="btn btn-primary" href="/admin/posts/create">+ New</a>
+</form>
+<table class="table table-striped">
+    <thead><tr><th>Title</th><th>Slug</th><th>Type</th><th>Published</th><th></th></tr></thead>
+    <tbody>
+        @foreach (var p in Model)
+        {
+            <tr>
+                <td>@p.Title</td>
+                <td>@p.Slug</td>
+                <td>@p.Type</td>
+                <td>@(p.Published ? "Yes" : "No")</td>
+                <td>
+                    <a class="btn btn-sm btn-outline-primary" href="/admin/posts/edit/@p.Id">Edit</a>
+                    <a class="btn btn-sm btn-outline-danger" href="/admin/posts/delete/@p.Id">Delete</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

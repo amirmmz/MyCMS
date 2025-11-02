@@ -1,0 +1,17 @@
+﻿@model MyCms.Application.Orders.OrderSummaryDto
+@{
+    ViewData["Title"] = "وضعیت سفارش";
+}
+<partial name="_Alerts" />
+<div class="card p-3">
+    <div>کد سفارش: <strong>@Model.Id</strong></div>
+    <div>مبلغ کل: <strong>@Model.Total.ToString("N0")</strong> تومان</div>
+    <div>وضعیت: <strong>@Model.Status</strong></div>
+    @if (Model.Status == "PendingPayment")
+    {
+        <form method="post" action="/checkout/pay/@Model.Id" class="mt-3">
+            @Html.AntiForgeryToken()
+            <button class="btn btn-success">تایید پرداخت (شبیه‌سازی)</button>
+        </form>
+    }
+</div>

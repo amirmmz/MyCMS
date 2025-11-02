@@ -1,0 +1,24 @@
+﻿@model PostUpsertDto
+
+@{
+    ViewData["Title"] = "Create Post";
+}
+<h2>Create Post</h2>
+<form method="post">
+    @Html.AntiForgeryToken()
+    <div class="mb-3"><label>Title</label><input asp-for="Title" class="form-control" /></div>
+    <div class="mb-3"><label>Slug</label><input asp-for="Slug" class="form-control" /></div>
+    <div class="mb-3">
+        <label>Type</label>
+        <select asp-for="Type" class="form-select">
+            <option value="post">post</option>
+            <option value="page">page</option>
+        </select>
+    </div>
+    <div class="mb-3"><label>Content</label><textarea asp-for="Content" class="form-control" rows="6"></textarea></div>
+    <div class="form-check mb-3">
+        <input asp-for="Published" class="form-check-input" /><label class="form-check-label" asp-for="Published">Published</label>
+    </div>
+    <button class="btn btn-primary" type="submit">Save</button>
+    <a class="btn btn-secondary" href="/admin/posts">Back</a>
+</form>

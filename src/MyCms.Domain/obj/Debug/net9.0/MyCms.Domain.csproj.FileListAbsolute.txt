@@ -1,0 +1,11 @@
+I:\Projects\Csharp\CMS\src\MyCms.Domain\bin\Debug\net9.0\MyCms.Domain.deps.json
+I:\Projects\Csharp\CMS\src\MyCms.Domain\bin\Debug\net9.0\MyCms.Domain.dll
+I:\Projects\Csharp\CMS\src\MyCms.Domain\bin\Debug\net9.0\MyCms.Domain.pdb
+I:\Projects\Csharp\CMS\src\MyCms.Domain\obj\Debug\net9.0\MyCms.Domain.GeneratedMSBuildEditorConfig.editorconfig
+I:\Projects\Csharp\CMS\src\MyCms.Domain\obj\Debug\net9.0\MyCms.Domain.AssemblyInfoInputs.cache
+I:\Projects\Csharp\CMS\src\MyCms.Domain\obj\Debug\net9.0\MyCms.Domain.AssemblyInfo.cs
+I:\Projects\Csharp\CMS\src\MyCms.Domain\obj\Debug\net9.0\MyCms.Domain.csproj.CoreCompileInputs.cache
+I:\Projects\Csharp\CMS\src\MyCms.Domain\obj\Debug\net9.0\MyCms.Domain.dll
+I:\Projects\Csharp\CMS\src\MyCms.Domain\obj\Debug\net9.0\refint\MyCms.Domain.dll
+I:\Projects\Csharp\CMS\src\MyCms.Domain\obj\Debug\net9.0\MyCms.Domain.pdb
+I:\Projects\Csharp\CMS\src\MyCms.Domain\obj\Debug\net9.0\ref\MyCms.Domain.dll

@@ -1,0 +1,15 @@
+﻿@model ProductDto
+
+@{
+    ViewData["Title"] = "Delete Product";
+}
+<h2>Delete Product</h2>
+<p>نام: <strong>@Model.Name</strong></p>
+<partial name="_ValidationScriptsPartial" /> <!-- اگر bundle داری -->
+<div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+<form method="post">
+    @Html.AntiForgeryToken()
+    <button class="btn btn-danger" type="submit">Delete</button>
+    <a class="btn btn-secondary" href="/admin/products">Cancel</a>
+</form>

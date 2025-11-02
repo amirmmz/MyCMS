@@ -1,0 +1,7 @@
+﻿@model PostDto
+
+@{
+    ViewData["Title"] = Model.Title;
+}
+<h1>@Model.Title</h1>
+<article>@Html.Raw(Model.Content)</article>

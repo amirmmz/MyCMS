@@ -1,0 +1,65 @@
+﻿@model OrderDetailDto
+@{
+    ViewData["Title"] = "Order " + Model.Number;
+}
+<partial name="_Alerts" />
+
+<div class="d-flex align-items-center mb-3">
+    <h1 class="h5 me-auto">Order @Model.Number</h1>
+    <div class="btn-group">
+        @if (Model.Status == "PendingPayment")
+        {
+            <form method="post" action="/admin/orders/pay/@Model.Id">
+                @Html.AntiForgeryToken()
+                <button class="btn btn-success btn-sm">Mark Paid</button>
+            </form>
+        }
+        @if (Model.Status != "Canceled")
+        {
+            <form method="post" action="/admin/orders/cancel/@Model.Id" class="ms-2">
+                @Html.AntiForgeryToken()
+                <button class="btn btn-outline-danger btn-sm">Cancel</button>
+            </form>
+        }
+    </div>
+</div>
+
+<div class="row g-3">
+    <div class="col-md-7">
+        <div class="card p-3">
+            <div class="mb-2"><strong>Status:</strong> @Model.Status</div>
+            <div class="mb-2"><strong>Total:</strong> @Model.Total.ToString("N0")</div>
+            <table class="table table-sm">
+                <thead><tr><th>Product</th><th>Qty</th><th>Unit</th><th>Sum</th></tr></thead>
+                <tbody>
+                    @foreach (var it in Model.Items)
+                    {
+                        <tr>
+                            <td>@it.ProductName</td>
+                            <td>@it.Quantity</td>
+                            <td>@it.UnitPrice.ToString("N0")</td>
+                            <td>@((it.UnitPrice * it.Quantity).ToString("N0"))</td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+    <div class="col-md-5">
+        <div class="card p-3">
+            <h6>Shipping</h6>
+            <div>@Model.FullName</div>
+            <div>@Model.Phone</div>
+            @if (!string.IsNullOrWhiteSpace(Model.Email))
+            {
+                <div>@Model.Email</div>
+            }
+            <div>@Model.City</div>
+            <div>@Model.Line1</div>
+            @if (!string.IsNullOrWhiteSpace(Model.PostalCode))
+            {
+                <div>@Model.PostalCode</div>
+            }
+        </div>
+    </div>
+</div>

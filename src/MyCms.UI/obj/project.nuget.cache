@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "rD8VCpX/CBc=",
+  "success": true,
+  "projectFilePath": "I:\\Projects\\Csharp\\CMS\\src\\MyCms.UI\\MyCms.UI.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\AmirMahdiMz\\.nuget\\packages\\microsoft.net.sdk.compilers.toolset\\9.0.303\\microsoft.net.sdk.compilers.toolset.9.0.303.nupkg.sha512"
+  ],
+  "logs": []
+}

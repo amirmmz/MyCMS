@@ -1,0 +1,64 @@
+﻿@model MyCms.Application.Common.PagedResult<MyCms.Application.Products.ProductListItemDto>
+@{
+    var cats = (List<MyCms.Application.Categories.CategoryListItemDto>)ViewBag.categories;
+    string cur = ViewBag.category as string ?? "";
+    string q = ViewBag.q as string ?? "";
+}
+
+<div class="row row-cols-1 row-cols-md-3 g-3">
+    @foreach (var p in Model.Items)
+    {
+        <div class="col">
+            <div class="card h-100">
+                @if (!string.IsNullOrWhiteSpace(p.ImageUrl))
+                {
+                    <img src="@p.ImageUrl" class="card-img-top" alt="" style="height:180px;object-fit:cover">
+                }
+                <div class="card-body">
+                    <h6 class="card-title">@p.Name</h6>
+                    <div class="text-muted small mb-2">@p.Price.ToString("N0") تومان</div>
+                    <div class="d-flex gap-2">
+                        <a class="btn btn-sm btn-outline-secondary" href="/products/@p.Slug">مشاهده</a>
+                        <form method="post" action="/cart/add">
+                            @Html.AntiForgeryToken()
+                            <input type="hidden" name="productId" value="@p.Id" />
+                            <button class="btn btn-sm btn-primary">افزودن</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    }
+</div>
+@{
+    int page = Model.Page, pageSize = Model.PageSize;
+    var totalPages = (int)Math.Ceiling((double)Model.TotalItems / pageSize);
+    string qs(string key, string? val)
+    {
+        var dict = new Dictionary<string, string?> { ["page"] = null, ["q"] = q, ["category"] = cur };
+        dict[key] = val;
+        var parts = dict.Where(kv => !string.IsNullOrWhiteSpace(kv.Value))
+                        .Select(kv => $"{kv.Key}={Uri.EscapeDataString(kv.Value!)}");
+        return "/products" + (parts.Any() ? "?" + string.Join("&", parts) : "");
+    }
+}
+@if (totalPages > 1)
+{
+    <nav class="mt-3">
+        <ul class="pagination justify-content-center">
+            <li class="page-item @(page<=1?"disabled":null)">
+                <a class="page-link" href="@qs("page",(page-1).ToString())">قبلی</a>
+            </li>
+            @for (int i = 1; i <= totalPages; i++)
+            {
+                <li class="page-item @(i==page?"active":null)">
+                    <a class="page-link" href="@qs("page", i.ToString())">@i</a>
+                </li>
+            }
+            <li class="page-item @(page>=totalPages?"disabled":null)">
+                <a class="page-link" href="@qs("page",(page+1).ToString())">بعدی</a>
+            </li>
+        </ul>
+    </nav>
+}
+

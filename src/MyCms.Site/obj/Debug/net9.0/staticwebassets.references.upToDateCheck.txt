@@ -1,0 +1,7 @@
+I:\Projects\Csharp\CMS\src\MyCms.UI\obj\Debug\net9.0\staticwebassets.build.json
+I:\Projects\Csharp\CMS\src\MyCms.UI\obj\Debug\net9.0\staticwebassets.build.json
+I:\Projects\Csharp\CMS\src\MyCms.UI\obj\Debug\net9.0\staticwebassets.build.json
+I:\Projects\Csharp\CMS\src\MyCms.UI\obj\Debug\net9.0\staticwebassets.build.json
+I:\Projects\Csharp\CMS\src\MyCms.UI\obj\Debug\net9.0\staticwebassets.build.json
+I:\Projects\Csharp\CMS\src\MyCms.UI\obj\Debug\net9.0\staticwebassets.build.json
+I:\Projects\Csharp\CMS\src\MyCms.UI\obj\Debug\net9.0\staticwebassets.build.json

@@ -1,0 +1,17 @@
+I:\Projects\Csharp\CMS\src\MyCms.Application\bin\Debug\net9.0\MyCms.Application.deps.json
+I:\Projects\Csharp\CMS\src\MyCms.Application\bin\Debug\net9.0\MyCms.Application.runtimeconfig.json
+I:\Projects\Csharp\CMS\src\MyCms.Application\bin\Debug\net9.0\MyCms.Application.dll
+I:\Projects\Csharp\CMS\src\MyCms.Application\bin\Debug\net9.0\MyCms.Application.pdb
+I:\Projects\Csharp\CMS\src\MyCms.Application\bin\Debug\net9.0\MyCms.Domain.dll
+I:\Projects\Csharp\CMS\src\MyCms.Application\bin\Debug\net9.0\MyCms.Domain.pdb
+I:\Projects\Csharp\CMS\src\MyCms.Application\obj\Debug\net9.0\MyCms.Application.csproj.AssemblyReference.cache
+I:\Projects\Csharp\CMS\src\MyCms.Application\obj\Debug\net9.0\MyCms.Application.GeneratedMSBuildEditorConfig.editorconfig
+I:\Projects\Csharp\CMS\src\MyCms.Application\obj\Debug\net9.0\MyCms.Application.AssemblyInfoInputs.cache
+I:\Projects\Csharp\CMS\src\MyCms.Application\obj\Debug\net9.0\MyCms.Application.AssemblyInfo.cs
+I:\Projects\Csharp\CMS\src\MyCms.Application\obj\Debug\net9.0\MyCms.Application.csproj.CoreCompileInputs.cache
+I:\Projects\Csharp\CMS\src\MyCms.Application\obj\Debug\net9.0\MyCms.Ap.8AEF922C.Up2Date
+I:\Projects\Csharp\CMS\src\MyCms.Application\obj\Debug\net9.0\MyCms.Application.dll
+I:\Projects\Csharp\CMS\src\MyCms.Application\obj\Debug\net9.0\refint\MyCms.Application.dll
+I:\Projects\Csharp\CMS\src\MyCms.Application\obj\Debug\net9.0\MyCms.Application.pdb
+I:\Projects\Csharp\CMS\src\MyCms.Application\obj\Debug\net9.0\MyCms.Application.genruntimeconfig.cache
+I:\Projects\Csharp\CMS\src\MyCms.Application\obj\Debug\net9.0\ref\MyCms.Application.dll

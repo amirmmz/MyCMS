@@ -1,0 +1,17 @@
+﻿@model MyCms.Application.Orders.CheckoutDto
+@{
+    ViewData["Title"] = "آدرس و اطلاعات تماس";
+}
+<h1 class="h5 mb-3">آدرس ارسال</h1>
+<form method="post">
+    @Html.AntiForgeryToken()
+    <div class="row g-2">
+        <div class="col-md-6"><label class="form-label">نام و نام خانوادگی</label><input asp-for="FullName" class="form-control" /></div>
+        <div class="col-md-6"><label class="form-label">شماره تماس</label><input asp-for="Phone" class="form-control" /></div>
+        <div class="col-md-6"><label class="form-label">ایمیل</label><input asp-for="Email" class="form-control" /></div>
+        <div class="col-md-6"><label class="form-label">شهر</label><input asp-for="City" class="form-control" /></div>
+        <div class="col-12"><label class="form-label">آدرس</label><input asp-for="Line1" class="form-control" /></div>
+        <div class="col-md-6"><label class="form-label">کد پستی</label><input asp-for="PostalCode" class="form-control" /></div>
+    </div>
+    <button class="btn btn-primary mt-3">ثبت سفارش</button>
+</form>

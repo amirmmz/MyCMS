@@ -1,0 +1,483 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "I:\\Projects\\Csharp\\CMS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{80712345-0FA0-579A-2229-E8C8EAAAC25E}|src\\MyCms.Site\\MyCms.Site.csproj|i:\\projects\\csharp\\cms\\src\\mycms.site\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80712345-0FA0-579A-2229-E8C8EAAAC25E}|src\\MyCms.Site\\MyCms.Site.csproj|solutionrelative:src\\mycms.site\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80712345-0FA0-579A-2229-E8C8EAAAC25E}|src\\MyCms.Site\\MyCms.Site.csproj|i:\\projects\\csharp\\cms\\src\\mycms.site\\controllers\\errorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80712345-0FA0-579A-2229-E8C8EAAAC25E}|src\\MyCms.Site\\MyCms.Site.csproj|solutionrelative:src\\mycms.site\\controllers\\errorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A43BC360-2152-0FCE-CC27-369941A20657}|src\\MyCms.Api\\MyCms.Api.csproj|i:\\projects\\csharp\\cms\\src\\mycms.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A43BC360-2152-0FCE-CC27-369941A20657}|src\\MyCms.Api\\MyCms.Api.csproj|solutionrelative:src\\mycms.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D747E8A-4D5D-D76D-633C-F36043470FED}|src\\MyCms.Admin\\MyCms.Admin.csproj|i:\\projects\\csharp\\cms\\src\\mycms.admin\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D747E8A-4D5D-D76D-633C-F36043470FED}|src\\MyCms.Admin\\MyCms.Admin.csproj|solutionrelative:src\\mycms.admin\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80712345-0FA0-579A-2229-E8C8EAAAC25E}|src\\MyCms.Site\\MyCms.Site.csproj|i:\\projects\\csharp\\cms\\src\\mycms.site\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80712345-0FA0-579A-2229-E8C8EAAAC25E}|src\\MyCms.Site\\MyCms.Site.csproj|solutionrelative:src\\mycms.site\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80712345-0FA0-579A-2229-E8C8EAAAC25E}|src\\MyCms.Site\\MyCms.Site.csproj|i:\\projects\\csharp\\cms\\src\\mycms.site\\models\\cartviewmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80712345-0FA0-579A-2229-E8C8EAAAC25E}|src\\MyCms.Site\\MyCms.Site.csproj|solutionrelative:src\\mycms.site\\models\\cartviewmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80712345-0FA0-579A-2229-E8C8EAAAC25E}|src\\MyCms.Site\\MyCms.Site.csproj|i:\\projects\\csharp\\cms\\src\\mycms.site\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{80712345-0FA0-579A-2229-E8C8EAAAC25E}|src\\MyCms.Site\\MyCms.Site.csproj|solutionrelative:src\\mycms.site\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80712345-0FA0-579A-2229-E8C8EAAAC25E}|src\\MyCms.Site\\MyCms.Site.csproj|i:\\projects\\csharp\\cms\\src\\mycms.site\\views\\products\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{80712345-0FA0-579A-2229-E8C8EAAAC25E}|src\\MyCms.Site\\MyCms.Site.csproj|solutionrelative:src\\mycms.site\\views\\products\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26BBD6EA-C0F6-34A9-FAB4-16EA3CD95E54}|src\\MyCms.Application\\MyCms.Application.csproj|i:\\projects\\csharp\\cms\\src\\mycms.application\\products\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26BBD6EA-C0F6-34A9-FAB4-16EA3CD95E54}|src\\MyCms.Application\\MyCms.Application.csproj|solutionrelative:src\\mycms.application\\products\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C8B665D-09F8-748A-0659-D66FD0CE3FFA}|src\\MyCms.Infrastructure\\MyCms.Infrastructure.csproj|i:\\projects\\csharp\\cms\\src\\mycms.infrastructure\\repositories\\efproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C8B665D-09F8-748A-0659-D66FD0CE3FFA}|src\\MyCms.Infrastructure\\MyCms.Infrastructure.csproj|solutionrelative:src\\mycms.infrastructure\\repositories\\efproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26BBD6EA-C0F6-34A9-FAB4-16EA3CD95E54}|src\\MyCms.Application\\MyCms.Application.csproj|i:\\projects\\csharp\\cms\\src\\mycms.application\\categories\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26BBD6EA-C0F6-34A9-FAB4-16EA3CD95E54}|src\\MyCms.Application\\MyCms.Application.csproj|solutionrelative:src\\mycms.application\\categories\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26BBD6EA-C0F6-34A9-FAB4-16EA3CD95E54}|src\\MyCms.Application\\MyCms.Application.csproj|i:\\projects\\csharp\\cms\\src\\mycms.application\\products\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26BBD6EA-C0F6-34A9-FAB4-16EA3CD95E54}|src\\MyCms.Application\\MyCms.Application.csproj|solutionrelative:src\\mycms.application\\products\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80712345-0FA0-579A-2229-E8C8EAAAC25E}|src\\MyCms.Site\\MyCms.Site.csproj|i:\\projects\\csharp\\cms\\src\\mycms.site\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{80712345-0FA0-579A-2229-E8C8EAAAC25E}|src\\MyCms.Site\\MyCms.Site.csproj|solutionrelative:src\\mycms.site\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80712345-0FA0-579A-2229-E8C8EAAAC25E}|src\\MyCms.Site\\MyCms.Site.csproj|i:\\projects\\csharp\\cms\\src\\mycms.site\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80712345-0FA0-579A-2229-E8C8EAAAC25E}|src\\MyCms.Site\\MyCms.Site.csproj|solutionrelative:src\\mycms.site\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80712345-0FA0-579A-2229-E8C8EAAAC25E}|src\\MyCms.Site\\MyCms.Site.csproj|i:\\projects\\csharp\\cms\\src\\mycms.site\\views\\products\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{80712345-0FA0-579A-2229-E8C8EAAAC25E}|src\\MyCms.Site\\MyCms.Site.csproj|solutionrelative:src\\mycms.site\\views\\products\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26BBD6EA-C0F6-34A9-FAB4-16EA3CD95E54}|src\\MyCms.Application\\MyCms.Application.csproj|i:\\projects\\csharp\\cms\\src\\mycms.application\\products\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26BBD6EA-C0F6-34A9-FAB4-16EA3CD95E54}|src\\MyCms.Application\\MyCms.Application.csproj|solutionrelative:src\\mycms.application\\products\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D747E8A-4D5D-D76D-633C-F36043470FED}|src\\MyCms.Admin\\MyCms.Admin.csproj|i:\\projects\\csharp\\cms\\src\\mycms.admin\\views\\categories\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7D747E8A-4D5D-D76D-633C-F36043470FED}|src\\MyCms.Admin\\MyCms.Admin.csproj|solutionrelative:src\\mycms.admin\\views\\categories\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D747E8A-4D5D-D76D-633C-F36043470FED}|src\\MyCms.Admin\\MyCms.Admin.csproj|i:\\projects\\csharp\\cms\\src\\mycms.admin\\views\\categories\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7D747E8A-4D5D-D76D-633C-F36043470FED}|src\\MyCms.Admin\\MyCms.Admin.csproj|solutionrelative:src\\mycms.admin\\views\\categories\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D747E8A-4D5D-D76D-633C-F36043470FED}|src\\MyCms.Admin\\MyCms.Admin.csproj|i:\\projects\\csharp\\cms\\src\\mycms.admin\\views\\categories\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7D747E8A-4D5D-D76D-633C-F36043470FED}|src\\MyCms.Admin\\MyCms.Admin.csproj|solutionrelative:src\\mycms.admin\\views\\categories\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D747E8A-4D5D-D76D-633C-F36043470FED}|src\\MyCms.Admin\\MyCms.Admin.csproj|i:\\projects\\csharp\\cms\\src\\mycms.admin\\views\\categories\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7D747E8A-4D5D-D76D-633C-F36043470FED}|src\\MyCms.Admin\\MyCms.Admin.csproj|solutionrelative:src\\mycms.admin\\views\\categories\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D747E8A-4D5D-D76D-633C-F36043470FED}|src\\MyCms.Admin\\MyCms.Admin.csproj|i:\\projects\\csharp\\cms\\src\\mycms.admin\\views\\products\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7D747E8A-4D5D-D76D-633C-F36043470FED}|src\\MyCms.Admin\\MyCms.Admin.csproj|solutionrelative:src\\mycms.admin\\views\\products\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D747E8A-4D5D-D76D-633C-F36043470FED}|src\\MyCms.Admin\\MyCms.Admin.csproj|i:\\projects\\csharp\\cms\\src\\mycms.admin\\views\\products\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7D747E8A-4D5D-D76D-633C-F36043470FED}|src\\MyCms.Admin\\MyCms.Admin.csproj|solutionrelative:src\\mycms.admin\\views\\products\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D747E8A-4D5D-D76D-633C-F36043470FED}|src\\MyCms.Admin\\MyCms.Admin.csproj|i:\\projects\\csharp\\cms\\src\\mycms.admin\\views\\products\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7D747E8A-4D5D-D76D-633C-F36043470FED}|src\\MyCms.Admin\\MyCms.Admin.csproj|solutionrelative:src\\mycms.admin\\views\\products\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26BBD6EA-C0F6-34A9-FAB4-16EA3CD95E54}|src\\MyCms.Application\\MyCms.Application.csproj|i:\\projects\\csharp\\cms\\src\\mycms.application\\validation\\checkoutdtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26BBD6EA-C0F6-34A9-FAB4-16EA3CD95E54}|src\\MyCms.Application\\MyCms.Application.csproj|solutionrelative:src\\mycms.application\\validation\\checkoutdtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26BBD6EA-C0F6-34A9-FAB4-16EA3CD95E54}|src\\MyCms.Application\\MyCms.Application.csproj|i:\\projects\\csharp\\cms\\src\\mycms.application\\validation\\postupsertdtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26BBD6EA-C0F6-34A9-FAB4-16EA3CD95E54}|src\\MyCms.Application\\MyCms.Application.csproj|solutionrelative:src\\mycms.application\\validation\\postupsertdtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26BBD6EA-C0F6-34A9-FAB4-16EA3CD95E54}|src\\MyCms.Application\\MyCms.Application.csproj|i:\\projects\\csharp\\cms\\src\\mycms.application\\validation\\categoryupsertdtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26BBD6EA-C0F6-34A9-FAB4-16EA3CD95E54}|src\\MyCms.Application\\MyCms.Application.csproj|solutionrelative:src\\mycms.application\\validation\\categoryupsertdtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26BBD6EA-C0F6-34A9-FAB4-16EA3CD95E54}|src\\MyCms.Application\\MyCms.Application.csproj|i:\\projects\\csharp\\cms\\src\\mycms.application\\validation\\productupsertdtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26BBD6EA-C0F6-34A9-FAB4-16EA3CD95E54}|src\\MyCms.Application\\MyCms.Application.csproj|solutionrelative:src\\mycms.application\\validation\\productupsertdtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ErrorController.cs",
+              "DocumentMoniker": "I:\\Projects\\Csharp\\CMS\\src\\MyCms.Site\\Controllers\\ErrorController.cs",
+              "RelativeDocumentMoniker": "src\\MyCms.Site\\Controllers\\ErrorController.cs",
+              "ToolTip": "I:\\Projects\\Csharp\\CMS\\src\\MyCms.Site\\Controllers\\ErrorController.cs",
+              "RelativeToolTip": "src\\MyCms.Site\\Controllers\\ErrorController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T10:28:44.64Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "I:\\Projects\\Csharp\\CMS\\src\\MyCms.Site\\Controllers\\CartController.cs",
+              "RelativeDocumentMoniker": "src\\MyCms.Site\\Controllers\\CartController.cs",
+              "ToolTip": "I:\\Projects\\Csharp\\CMS\\src\\MyCms.Site\\Controllers\\CartController.cs",
+              "RelativeToolTip": "src\\MyCms.Site\\Controllers\\CartController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBcAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T18:44:26.131Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "I:\\Projects\\Csharp\\CMS\\src\\MyCms.Site\\Program.cs",
+              "RelativeDocumentMoniker": "src\\MyCms.Site\\Program.cs",
+              "ToolTip": "I:\\Projects\\Csharp\\CMS\\src\\MyCms.Site\\Program.cs",
+              "RelativeToolTip": "src\\MyCms.Site\\Program.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAAAFYAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T17:28:36.513Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "I:\\Projects\\Csharp\\CMS\\src\\MyCms.Application\\Products\\ProductService.cs",
+              "RelativeDocumentMoniker": "src\\MyCms.Application\\Products\\ProductService.cs",
+              "ToolTip": "I:\\Projects\\Csharp\\CMS\\src\\MyCms.Application\\Products\\ProductService.cs",
+              "RelativeToolTip": "src\\MyCms.Application\\Products\\ProductService.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAYwDkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T18:43:07.975Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CartViewModels.cs",
+              "DocumentMoniker": "I:\\Projects\\Csharp\\CMS\\src\\MyCms.Site\\Models\\CartViewModels.cs",
+              "RelativeDocumentMoniker": "src\\MyCms.Site\\Models\\CartViewModels.cs",
+              "ToolTip": "I:\\Projects\\Csharp\\CMS\\src\\MyCms.Site\\Models\\CartViewModels.cs",
+              "RelativeToolTip": "src\\MyCms.Site\\Models\\CartViewModels.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAgAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T19:43:02.622Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "I:\\Projects\\Csharp\\CMS\\src\\MyCms.Admin\\Program.cs",
+              "RelativeDocumentMoniker": "src\\MyCms.Admin\\Program.cs",
+              "ToolTip": "I:\\Projects\\Csharp\\CMS\\src\\MyCms.Admin\\Program.cs",
+              "RelativeToolTip": "src\\MyCms.Admin\\Program.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAIwEUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T17:30:03.196Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "I:\\Projects\\Csharp\\CMS\\src\\MyCms.Api\\Program.cs",
+              "RelativeDocumentMoniker": "src\\MyCms.Api\\Program.cs",
+              "ToolTip": "I:\\Projects\\Csharp\\CMS\\src\\MyCms.Api\\Program.cs",
+              "RelativeToolTip": "src\\MyCms.Api\\Program.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAAAC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T17:30:37.754Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IProductRepository.cs",
+              "DocumentMoniker": "I:\\Projects\\Csharp\\CMS\\src\\MyCms.Application\\Products\\IProductRepository.cs",
+              "RelativeDocumentMoniker": "src\\MyCms.Application\\Products\\IProductRepository.cs",
+              "ToolTip": "I:\\Projects\\Csharp\\CMS\\src\\MyCms.Application\\Products\\IProductRepository.cs",
+              "RelativeToolTip": "src\\MyCms.Application\\Products\\IProductRepository.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA+wAkAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T18:43:25.046Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "EfProductRepository.cs",
+              "DocumentMoniker": "I:\\Projects\\Csharp\\CMS\\src\\MyCms.Infrastructure\\Repositories\\EfProductRepository.cs",
+              "RelativeDocumentMoniker": "src\\MyCms.Infrastructure\\Repositories\\EfProductRepository.cs",
+              "ToolTip": "I:\\Projects\\Csharp\\CMS\\src\\MyCms.Infrastructure\\Repositories\\EfProductRepository.cs",
+              "RelativeToolTip": "src\\MyCms.Infrastructure\\Repositories\\EfProductRepository.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAUwGIAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T18:43:41.609Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "I:\\Projects\\Csharp\\CMS\\src\\MyCms.Site\\Views\\Cart\\Index.cshtml",
+              "RelativeDocumentMoniker": "src\\MyCms.Site\\Views\\Cart\\Index.cshtml",
+              "ToolTip": "I:\\Projects\\Csharp\\CMS\\src\\MyCms.Site\\Views\\Cart\\Index.cshtml",
+              "RelativeToolTip": "src\\MyCms.Site\\Views\\Cart\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-14T18:47:05.586Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "I:\\Projects\\Csharp\\CMS\\src\\MyCms.Site\\Views\\Products\\Index.cshtml",
+              "RelativeDocumentMoniker": "src\\MyCms.Site\\Views\\Products\\Index.cshtml",
+              "ToolTip": "I:\\Projects\\Csharp\\CMS\\src\\MyCms.Site\\Views\\Products\\Index.cshtml",
+              "RelativeToolTip": "src\\MyCms.Site\\Views\\Products\\Index.cshtml",
+              "ViewState": "AgIAACAAAAAAAAAAAAAowC8AAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-14T18:47:44.987Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CategoryService.cs",
+              "DocumentMoniker": "I:\\Projects\\Csharp\\CMS\\src\\MyCms.Application\\Categories\\CategoryService.cs",
+              "RelativeDocumentMoniker": "src\\MyCms.Application\\Categories\\CategoryService.cs",
+              "ToolTip": "I:\\Projects\\Csharp\\CMS\\src\\MyCms.Application\\Categories\\CategoryService.cs",
+              "RelativeToolTip": "src\\MyCms.Application\\Categories\\CategoryService.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAIBQwAwAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T17:14:09.008Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "I:\\Projects\\Csharp\\CMS\\src\\MyCms.Site\\Views\\Products\\Details.cshtml",
+              "RelativeDocumentMoniker": "src\\MyCms.Site\\Views\\Products\\Details.cshtml",
+              "ToolTip": "I:\\Projects\\Csharp\\CMS\\src\\MyCms.Site\\Views\\Products\\Details.cshtml",
+              "RelativeToolTip": "src\\MyCms.Site\\Views\\Products\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-14T18:48:36.64Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "I:\\Projects\\Csharp\\CMS\\src\\MyCms.Site\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "src\\MyCms.Site\\Controllers\\ProductsController.cs",
+              "ToolTip": "I:\\Projects\\Csharp\\CMS\\src\\MyCms.Site\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "src\\MyCms.Site\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAIBJwBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T18:49:32.09Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "I:\\Projects\\Csharp\\CMS\\src\\MyCms.Site\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "src\\MyCms.Site\\Views\\_ViewImports.cshtml",
+              "ToolTip": "I:\\Projects\\Csharp\\CMS\\src\\MyCms.Site\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "src\\MyCms.Site\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-14T19:45:23.455Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IProductService.cs",
+              "DocumentMoniker": "I:\\Projects\\Csharp\\CMS\\src\\MyCms.Application\\Products\\IProductService.cs",
+              "RelativeDocumentMoniker": "src\\MyCms.Application\\Products\\IProductService.cs",
+              "ToolTip": "I:\\Projects\\Csharp\\CMS\\src\\MyCms.Application\\Products\\IProductService.cs",
+              "RelativeToolTip": "src\\MyCms.Application\\Products\\IProductService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T18:42:55.162Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "I:\\Projects\\Csharp\\CMS\\src\\MyCms.Admin\\Views\\Categories\\Create.cshtml",
+              "RelativeDocumentMoniker": "src\\MyCms.Admin\\Views\\Categories\\Create.cshtml",
+              "ToolTip": "I:\\Projects\\Csharp\\CMS\\src\\MyCms.Admin\\Views\\Categories\\Create.cshtml",
+              "RelativeToolTip": "src\\MyCms.Admin\\Views\\Categories\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-14T17:35:53.793Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "I:\\Projects\\Csharp\\CMS\\src\\MyCms.Admin\\Views\\Categories\\Delete.cshtml",
+              "RelativeDocumentMoniker": "src\\MyCms.Admin\\Views\\Categories\\Delete.cshtml",
+              "ToolTip": "I:\\Projects\\Csharp\\CMS\\src\\MyCms.Admin\\Views\\Categories\\Delete.cshtml",
+              "RelativeToolTip": "src\\MyCms.Admin\\Views\\Categories\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-14T17:35:48.947Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "I:\\Projects\\Csharp\\CMS\\src\\MyCms.Admin\\Views\\Categories\\Edit.cshtml",
+              "RelativeDocumentMoniker": "src\\MyCms.Admin\\Views\\Categories\\Edit.cshtml",
+              "ToolTip": "I:\\Projects\\Csharp\\CMS\\src\\MyCms.Admin\\Views\\Categories\\Edit.cshtml",
+              "RelativeToolTip": "src\\MyCms.Admin\\Views\\Categories\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-14T17:35:46.656Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "I:\\Projects\\Csharp\\CMS\\src\\MyCms.Admin\\Views\\Categories\\Index.cshtml",
+              "RelativeDocumentMoniker": "src\\MyCms.Admin\\Views\\Categories\\Index.cshtml",
+              "ToolTip": "I:\\Projects\\Csharp\\CMS\\src\\MyCms.Admin\\Views\\Categories\\Index.cshtml",
+              "RelativeToolTip": "src\\MyCms.Admin\\Views\\Categories\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-14T17:35:42.795Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "I:\\Projects\\Csharp\\CMS\\src\\MyCms.Admin\\Views\\Products\\Edit.cshtml",
+              "RelativeDocumentMoniker": "src\\MyCms.Admin\\Views\\Products\\Edit.cshtml",
+              "ToolTip": "I:\\Projects\\Csharp\\CMS\\src\\MyCms.Admin\\Views\\Products\\Edit.cshtml",
+              "RelativeToolTip": "src\\MyCms.Admin\\Views\\Products\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-14T17:35:32.69Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "I:\\Projects\\Csharp\\CMS\\src\\MyCms.Admin\\Views\\Products\\Delete.cshtml",
+              "RelativeDocumentMoniker": "src\\MyCms.Admin\\Views\\Products\\Delete.cshtml",
+              "ToolTip": "I:\\Projects\\Csharp\\CMS\\src\\MyCms.Admin\\Views\\Products\\Delete.cshtml",
+              "RelativeToolTip": "src\\MyCms.Admin\\Views\\Products\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-14T17:35:26.416Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "I:\\Projects\\Csharp\\CMS\\src\\MyCms.Admin\\Views\\Products\\Create.cshtml",
+              "RelativeDocumentMoniker": "src\\MyCms.Admin\\Views\\Products\\Create.cshtml",
+              "ToolTip": "I:\\Projects\\Csharp\\CMS\\src\\MyCms.Admin\\Views\\Products\\Create.cshtml",
+              "RelativeToolTip": "src\\MyCms.Admin\\Views\\Products\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-14T17:34:53.318Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "CheckoutDtoValidator.cs",
+              "DocumentMoniker": "I:\\Projects\\Csharp\\CMS\\src\\MyCms.Application\\Validation\\CheckoutDtoValidator.cs",
+              "RelativeDocumentMoniker": "src\\MyCms.Application\\Validation\\CheckoutDtoValidator.cs",
+              "ToolTip": "I:\\Projects\\Csharp\\CMS\\src\\MyCms.Application\\Validation\\CheckoutDtoValidator.cs",
+              "RelativeToolTip": "src\\MyCms.Application\\Validation\\CheckoutDtoValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T17:34:18.426Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "PostUpsertDtoValidator.cs",
+              "DocumentMoniker": "I:\\Projects\\Csharp\\CMS\\src\\MyCms.Application\\Validation\\PostUpsertDtoValidator.cs",
+              "RelativeDocumentMoniker": "src\\MyCms.Application\\Validation\\PostUpsertDtoValidator.cs",
+              "ToolTip": "I:\\Projects\\Csharp\\CMS\\src\\MyCms.Application\\Validation\\PostUpsertDtoValidator.cs",
+              "RelativeToolTip": "src\\MyCms.Application\\Validation\\PostUpsertDtoValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T17:33:13.252Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "CategoryUpsertDtoValidator.cs",
+              "DocumentMoniker": "I:\\Projects\\Csharp\\CMS\\src\\MyCms.Application\\Validation\\CategoryUpsertDtoValidator.cs",
+              "RelativeDocumentMoniker": "src\\MyCms.Application\\Validation\\CategoryUpsertDtoValidator.cs",
+              "ToolTip": "I:\\Projects\\Csharp\\CMS\\src\\MyCms.Application\\Validation\\CategoryUpsertDtoValidator.cs",
+              "RelativeToolTip": "src\\MyCms.Application\\Validation\\CategoryUpsertDtoValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T17:32:49.121Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ProductUpsertDtoValidator.cs",
+              "DocumentMoniker": "I:\\Projects\\Csharp\\CMS\\src\\MyCms.Application\\Validation\\ProductUpsertDtoValidator.cs",
+              "RelativeDocumentMoniker": "src\\MyCms.Application\\Validation\\ProductUpsertDtoValidator.cs",
+              "ToolTip": "I:\\Projects\\Csharp\\CMS\\src\\MyCms.Application\\Validation\\ProductUpsertDtoValidator.cs",
+              "RelativeToolTip": "src\\MyCms.Application\\Validation\\ProductUpsertDtoValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T17:32:10.556Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
